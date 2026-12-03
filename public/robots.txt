@@ -1,6 +1,36 @@
 User-agent: *
 Allow: /
-Disallow: /termos-de-uso
-Disallow: /politica-de-privacidade
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Perplexity-User
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-Web
+Allow: /
+
+User-agent: anthropic-ai
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
 
 Sitemap: https://smartiptvbr.site/sitemap.xml
+# LLMs Context: https://smartiptvbr.site/llms.txt
+# Extended LLMs Context: https://smartiptvbr.site/llms-full.txt

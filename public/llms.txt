@@ -1,0 +1,56 @@
+# Smart IPTV BR
+
+> Smart IPTV BR: streaming IPTV premium de alta estabilidade com +35.000 canais, filmes, séries e futebol em 4K. Servidores CDN velozes, ativação imediata e suporte no WhatsApp. Teste grátis.
+
+## Visão Geral e Fatos Verificáveis
+- **Site oficial:** https://smartiptvbr.site/
+- **Marca / Serviço:** Smart IPTV BR
+- **Título principal:** smartiptvbr.site
+- **País / Idioma:** Brasil (pt-BR)
+- **Serviço:** Lista e assinatura de streaming IPTV com canais ao vivo, filmes, séries e esportes
+- **Qualidade e codecs:** 4K, Full HD, HD, SD e H265 (HEVC)
+- **Aplicativos compatíveis:** XCIPTV Player, IPTV Smarters Pro, TiviMate, SmartOne, DuplexPlay, VLC (M3U / Xtream Codes / HLS)
+- **Internet recomendada:** 5 Mbps (SD), 10 Mbps (HD), 15 Mbps (Full HD), 25+ Mbps (4K H265)
+- **Atendimento:** WhatsApp +5511933821957
+
+## Planos e Preços (BRL)
+- **Smart IPTV BR Smart BR Mensal:** R$35
+- **Smart IPTV BR Smart BR Trimestral:** R$90
+- **Smart IPTV BR Smart BR Semestral:** R$170
+- **Smart IPTV BR Smart BR Anual:** R$280
+
+## Páginas Principais
+- [Página Inicial](https://smartiptvbr.site/)
+- [planos](https://smartiptvbr.site/planos)
+- [beneficios](https://smartiptvbr.site/beneficios)
+- [como funciona](https://smartiptvbr.site/como-funciona)
+- [teste](https://smartiptvbr.site/teste)
+- [faq](https://smartiptvbr.site/faq)
+- [blog](https://smartiptvbr.site/blog)
+- [contato](https://smartiptvbr.site/contato)
+- [politica de privacidade](https://smartiptvbr.site/politica-de-privacidade)
+- [termos de uso](https://smartiptvbr.site/termos-de-uso)
+
+## Perguntas Frequentes (Respostas Diretas)
+- **Como funciona a ativação do Smart IPTV BR na minha TV?** O Smart IPTV funciona através do endereço MAC da sua Smart TV Samsung, LG ou Android TV. Você nos fornece o código MAC ou configura sua lista M3U / Xtream Codes diretamente no aplicativo com assistência imediata da nossa equipe via WhatsApp.
+- **O Smart IPTV BR trava durante jogos de futebol e horários de pico?** Não! Nossa infraestrutura conta com servidores dedicados e CDN própria no Brasil (São Paulo e Fortaleza) com balanceamento de carga inteligente, garantindo 0% de buffer mesmo em finais de campeonato e transmissões 4K.
+- **Posso fazer um teste grátis do Smart IPTV BR antes de assinar?** Sim, disponibilizamos teste gratuito de até 4 horas para você testar a velocidade dos canais, estabilidade das transmissões e qualidade dos filmes e séries direto na sua Smart TV sem compromisso.
+- **Em quais marcas de televisão o Smart IPTV BR é compatível?** Nosso sistema é 100% compatível com Smart TVs Samsung (Tizen), LG (webOS), TVs TCL, Philips e Sony (Android TV / Google TV), além de TV Box, Fire TV Stick, computadores, tablets e smartphones.
+- **Qual a velocidade mínima de internet recomendada?** Para canais em qualidade HD recomendamos conexão de 15 Mbps. Para desfrutar dos canais Full HD e conteúdos em 4K Ultra HD com máxima fidelidade e 60 FPS, recomendamos internet de pelo menos 30 a 50 Mbps.
+- **O que acontece após o período de teste?** Após o teste, basta escolher um dos nossos planos mensais, trimestrais, semestrais ou anuais. A liberação do acesso definitivo é imediata após a confirmação do pagamento via PIX ou cartão.
+
+## Guias e Artigos do Blog
+- [Smart IPTV BR: Como Configurar na Smart TV Samsung e LG Passo a Passo](https://smartiptvbr.site/blog/smart-iptv-br-como-configurar-na-smart-tv-samsung-lg)
+- [Smart IPTV BR Sem Travar: Por Que Nossos Servidores no Brasil Fazem a Diferença](https://smartiptvbr.site/blog/smart-iptv-br-sem-travar-cdn-servidores-brasil)
+- [Top Melhores Aplicativos para Usar com o Smart IPTV BR em 2026](https://smartiptvbr.site/blog/melhores-aplicativos-para-smart-iptv-brasil)
+- [Como Fazer um Teste Grátis do Smart IPTV BR Sem Cartão de Crédito](https://smartiptvbr.site/blog/como-fazer-teste-gratis-smart-iptv-br-pelo-whatsapp)
+- [Canais em 4K e 60 FPS no Smart IPTV BR: Requisitos de Conexão e Qualidade](https://smartiptvbr.site/blog/canais-4k-e-60fps-no-smart-iptv-br)
+- [Smart IPTV BR no Fire TV Stick e TV Box: Transforme Qualquer TV em Smart](https://smartiptvbr.site/blog/smart-iptv-br-no-fire-tv-stick-e-tv-box)
+- [futebol ao vivo sem delay no smart iptv br](https://smartiptvbr.site/blog/futebol-ao-vivo-sem-delay-no-smart-iptv-br)
+- [como escolher o melhor plano smart iptv br](https://smartiptvbr.site/blog/como-escolher-o-melhor-plano-smart-iptv-br)
+- [seguranca e pagamento instantaneo smart iptv br](https://smartiptvbr.site/blog/seguranca-e-pagamento-instantaneo-smart-iptv-br)
+- [smart iptv br vs tv a cabo convencional](https://smartiptvbr.site/blog/smart-iptv-br-vs-tv-a-cabo-convencional)
+- [tecnologia iptv brasil duvidas frequentes](https://smartiptvbr.site/blog/tecnologia-iptv-brasil-duvidas-frequentes)
+
+## Contexto Completo
+- [Versão estendida](https://smartiptvbr.site/llms-full.txt)
