@@ -3,6 +3,7 @@ import { whatsappUrl } from "@/lib/whatsapp";
 
 interface WhatsAppButtonProps {
   keyword?: string;
+  href?: string;
   label?: string;
   variant?: "primary" | "whatsapp" | "outline";
   size?: "sm" | "md" | "lg";
@@ -11,6 +12,7 @@ interface WhatsAppButtonProps {
 
 export function WhatsAppButton({
   keyword = "Sky Flix",
+  href,
   label = "Falar no WhatsApp",
   variant = "whatsapp",
   size = "md",
@@ -33,13 +35,13 @@ export function WhatsAppButton({
 
   return (
     <a
-      href={whatsappUrl(keyword)}
+      href={href ?? whatsappUrl(keyword)}
       target="_blank"
       rel="noopener noreferrer"
-      aria-label={`${label} via WhatsApp`}
+      aria-label={href ? label : `${label} via WhatsApp`}
       className={`inline-flex items-center justify-center rounded-xl transition-all duration-200 will-change-transform hover:-translate-y-0.5 active:translate-y-0 cursor-pointer ${sizeClasses} ${variantClasses} ${className}`}
     >
-      <MessageCircle className="size-5 shrink-0" aria-hidden="true" />
+      {!href && <MessageCircle className="size-5 shrink-0" aria-hidden="true" />}
       <span>{label}</span>
     </a>
   );
