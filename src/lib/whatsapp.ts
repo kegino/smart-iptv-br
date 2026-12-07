@@ -6,4 +6,4 @@ export function whatsappUrl(keyword: string = "Smart IPTV BR"): string {
 }
 
 /** Checkout da área do cliente — destino dos botões de assinatura. */
-export const CHECKOUT_URL = "https://cliente.connectword.online/assinar?codigo=PROMO35";
+export const CHECKOUT_URL = "https://cliente.connectword.online/assinar?codigo=PROMO35-M4Z8Q3";
