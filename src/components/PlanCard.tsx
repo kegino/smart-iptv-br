@@ -1,4 +1,3 @@
-import { CHECKOUT_URL } from "@/lib/whatsapp";
 import { Check, Sparkles } from "lucide-react";
 import { WhatsAppButton } from "./WhatsAppButton";
 import { CHECKOUT_URL } from "@/lib/whatsapp";
