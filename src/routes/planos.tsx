@@ -7,7 +7,7 @@ import { WhatsAppButton } from "@/components/WhatsAppButton";
 
 const TITLE = "Planos Smart IPTV BR — Preços a partir de R$35/mês sem fidelidade";
 const DESCRIPTION =
-  "Conheça os planos Smart IPTV BR: mensal R$35, trimestral R$90, semestral R$170 e anual R$280. +35.000 canais, 4K, futebol, filmes e séries sem travamento.";
+  "Conheça os planos Smart IPTV BR: mensal R$35, trimestral R$100, semestral R$170 e anual R$300. +35.000 canais, 4K, futebol, filmes e séries sem travamento.";
 
 export const Route = createFileRoute("/planos")({
   head: () => ({

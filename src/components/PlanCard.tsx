@@ -1,3 +1,4 @@
+import { CHECKOUT_URL } from "@/lib/whatsapp";
 import { Check, Sparkles } from "lucide-react";
 import { WhatsAppButton } from "./WhatsAppButton";
 
@@ -35,7 +36,7 @@ export const PLANS: Plan[] = [
     id: "trimestral",
     name: "Smart BR Trimestral",
     duration: "90 dias de acesso no Brasil",
-    price: "R$ 90",
+    price: "R$ 100",
     period: "/trimestre",
     description: "3 meses de estabilidade comprovada com desconto garantido na assinatura.",
     popular: false,
@@ -69,9 +70,9 @@ export const PLANS: Plan[] = [
     id: "anual",
     name: "Smart BR Anual",
     duration: "365 dias de acesso no Brasil",
-    price: "R$ 280",
+    price: "R$ 300",
     period: "/ano",
-    description: "Maior economia! 1 ano inteiro de streaming por apenas R$ 23,33 por mês.",
+    description: "Maior economia! 1 ano inteiro de streaming por apenas R$ 25,00 por mês.",
     popular: false,
     ctaKeyword: "Plano Anual Smart IPTV BR",
     features: [
@@ -118,7 +119,7 @@ export function PlanCard({ plan }: { plan: Plan }) {
       </ul>
 
       <div className="mt-6 pt-2">
-        <WhatsAppButton
+        <WhatsAppButton href={CHECKOUT_URL}
           keyword={plan.ctaKeyword}
           label="Contratar Acesso BR"
           variant={plan.popular ? "primary" : "whatsapp"}

@@ -46,7 +46,7 @@ export const FULL_FAQ: FaqItem[] = [
   },
   {
     q: "Posso usar a assinatura em mais de uma TV simultaneamente?",
-    a: "O plano padrão permite 1 tela simultânea com liberdade para instalar em múltiplos aparelhos. Caso necessite de pontos simultâneos para toda a família, oferecemos telas adicionais com valor promocional.",
+    a: "Todos os planos incluem 2 telas simultâneas por padrão para usar na Smart TV e em outro aparelho.",
   },
 ];
 
