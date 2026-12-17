@@ -120,6 +120,8 @@ export function PlanCard({ plan }: { plan: Plan }) {
       </ul>
 
       <div className="mt-6 pt-2">
+        <WhatsAppButton
+          href={CHECKOUT_URL}
           keyword={plan.ctaKeyword}
           label="Contratar Acesso BR"
           variant={plan.popular ? "primary" : "whatsapp"}
