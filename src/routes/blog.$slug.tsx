@@ -4,6 +4,7 @@ import { pageMeta, SITE_URL } from "@/lib/seo";
 import { Breadcrumb } from "@/components/Breadcrumb";
 import { FaqAccordion } from "@/components/FaqAccordion";
 import { WhatsAppButton } from "@/components/WhatsAppButton";
+import { CHECKOUT_URL } from "@/lib/whatsapp";
 import { getPost, POSTS } from "@/content/posts";
 
 export const Route = createFileRoute("/blog/$slug")({
@@ -145,7 +146,7 @@ function PostPage() {
             <p className="mt-2 text-slate-300">Teste grátis, sem cartão e ativação imediata via WhatsApp.</p>
             <div className="mt-6 flex flex-col justify-center gap-3 sm:flex-row">
               <WhatsAppButton keyword={`Teste Smart IPTV BR via ${post.slug}`} label="Fazer Teste Grátis" variant="whatsapp" />
-              <WhatsAppButton keyword={`Assinatura Smart IPTV BR via ${post.slug}`} label="Assinar Agora" variant="primary" />
+              <WhatsAppButton href={CHECKOUT_URL} keyword={`Assinatura Smart IPTV BR via ${post.slug}`} label="Assinar Agora" variant="primary" />
             </div>
           </div>
         </div>
